@@ -1,0 +1,8 @@
+.card-img-top {
+    /* 1. Establece una altura fija que todas las imágenes deben tener */
+    height: 350px; 
+    /* 2. Asegura que la imagen cubra todo el espacio sin distorsión */
+    object-fit: cover; 
+    /* 3. Opcional: Centra la imagen si es recortada */
+    object-position: center; 
+}
